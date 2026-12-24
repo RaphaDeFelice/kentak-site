@@ -208,7 +208,8 @@ details .resp{display:grid;grid-template-columns:220px 1fr 40px;gap:30px;overflo
 details .resp p{grid-column:2;padding:0 0 36px;color:#CFC5BA;font-size:18px;max-width:58ch}
 @media (max-width:760px){summary,details .resp{grid-template-columns:1fr 30px}summary .q{display:none}details .resp p{grid-column:1}}
 
-.contato{position:relative;overflow:hidden;padding:clamp(110px,15vh,150px) 0 28px;text-align:center}
+.contato{position:relative;overflow:hidden;min-height:calc(100vh - var(--rodape,86px));display:flex;flex-direction:column;justify-content:center;padding:calc(var(--menu,77px) + clamp(24px,4vh,48px)) 0 clamp(24px,4vh,48px);text-align:center}
+.contato>*{width:100%}
 .contato .luz{position:absolute;width:1100px;height:800px;left:50%;bottom:-360px;translate:-50% 0;border-radius:50%;background:radial-gradient(circle,rgba(169,80,47,.48),transparent 65%);pointer-events:none}
 .contato h2{position:relative;font-weight:500;font-size:clamp(40px,min(6.2vw,10.5vh),96px);line-height:.98;letter-spacing:-.055em;max-width:14ch;margin:0 auto}
 .contato h2 .t{font-family:"Fraunces",serif;font-weight:400;letter-spacing:-.03em;color:var(--terra-cl)}
@@ -589,5 +590,6 @@ footer .redes a:hover{color:var(--creme)}
   }
 })();
 </script>
+<script>(function(){var r=document.documentElement;function m(){var f=document.querySelector('footer'),h=document.getElementById('topo');if(f)r.style.setProperty('--rodape',f.offsetHeight+'px');if(h)r.style.setProperty('--menu',h.offsetHeight+'px');}m();addEventListener('resize',m);addEventListener('load',m);})();</script>
 </body>
 </html>
